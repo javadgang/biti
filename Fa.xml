@@ -66,7 +66,7 @@
 <string name="AccDescrChanSilentOff">ارسال اعلان‌ها</string>
 <string name="AccDescrChanSilentOn">ساکت ارسال کن</string>
 <string name="AccDescrChangeProfilePicture">عوض‌کردن پروف</string>
-<string name="AccDescrChannel">بیکارخونه</string>
+<string name="AccDescrChannel">شایعه‌سرا</string>
 <string name="AccDescrCloseMenu">بستن منو</string>
 <string name="AccDescrClosePlayer">پخش‌کننده صدا رو ببند</string>
 <string name="AccDescrCloseTrendingEmoji">ایموجی‌های‌پرطرفدارو‌ببند</string>
@@ -80,11 +80,11 @@
 <string name="AccDescrEmojiButton">ایموجی‌ها، استیکرها و گیف‌ها</string>
 <string name="AccDescrExpandPanel">پنلو بزرگ کن</string>
 <string name="AccDescrFingerprint">اثر انگشت</string>
-<string name="AccDescrForwarding">در حال هدایت از</string>
+<string name="AccDescrForwarding">داری ارسال میکنی از</string>
 <string name="AccDescrGIFs">گیف‌ها</string>
-<string name="AccDescrGoBack">بازگشت</string>
+<string name="AccDescrGoBack">برگشت</string>
 <string name="AccDescrGoToMessage">رفتن به پیام</string>
-<string name="AccDescrGroup">گروه</string>
+<string name="AccDescrGroup">محفل بیکاران</string>
 <string name="AccDescrHideAccounts">پنهان کردن حساب‌های کاربری</string>
 <string name="AccDescrIVHeading">عنوان</string>
 <string name="AccDescrIVTitle">عنوان</string>
