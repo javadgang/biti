@@ -3230,7 +3230,7 @@
 <string name="EditWidget">ویرایش ویجت</string>
 <string name="EditWidgetChatsInfo">آخرین پیام از گفتگوهایی که انتخاب می‌کنید، نمایش داده خواهد شد. در صورتی که گفتگوی مشخصی انتخاب نشود، جدیدترین گفتگوهای شما در این ویجت نمایش داده خواهند شد.</string>
 <string name="EditWidgetContactsInfo">میان‌برهایی به مهم‌ترین گفتگوهای شما برای دسترسی سریع نمایش داده می‌شود. در صورتی که کسی انتخاب نشده باشد، مخاطبین پرتکرار شما در این ویجت نمایش داده خواهند شد.</string>
-<string name="EditedMessage">ویرایش شده</string>
+<string name="EditedMessage">ادیت زده حواست باشه</string>
 <string name="EditorMuteHint">حالت بی‌صدا هم اکنون فعال است، بنابراین ویدیو به صورت خودکار پخش شده و همانند گیف تکرار می‌شود.</string>
 <string name="EditorSetCover">ویرایش کاور</string>
 <string name="EditorSetCoverGallery">انتخاب از گالری</string>
@@ -4993,7 +4993,7 @@
 <string name="Hybrid">ترکیبی</string>
 <string name="IUnderstand">متوجه‌ام</string>
 <string name="IVInteractionsChartTitle">تعاملات IV</string>
-<string name="IdCopied">شناسه عددی در حافظه کپی شد.</string>
+<string name="IdCopied">عددی‌که‌نشون‌میده‌چندمین‌نفرتوایتاست‌کپی‌شد</string>
 <string name="IfInactiveFor">در صورت غیرفعال بودن به مدت</string>
 <string name="ImagesTab2">تصاویر</string>
 <string name="Images_one">⁨%d⁩ تصویر</string>
@@ -6382,7 +6382,7 @@
 <string name="NowInContacts">⁨%1$s⁩ اکنون در مخاطبین شماست.</string>
 <string name="NumberNotOnEitaa">این شماره در ایتا نیست</string>
 <string name="NumberUnknown">ناشناس</string>
-<string name="NumericIdentifier">شناسه عددی</string>
+<string name="NumericIdentifier">چندمین نفر ایتا</string>
 <string name="OK">تأیید</string>
 <string name="October">اکتبر</string>
 <string name="Of">⁨%1$d⁩ از ⁨%2$d⁩</string>
@@ -6909,7 +6909,7 @@
 <string name="PhoneHidden">ناشناس</string>
 <string name="PhoneHome">خانه</string>
 <string name="PhoneMain">اصلی</string>
-<string name="PhoneMobile">شماره تلفن</string>
+<string name="PhoneMobile">شمارش</string>
 <string name="PhoneNumber">شماره تلفن</string>
 <string name="PhoneNumberAlert">کاربران در صورتی شماره تلفن جدید شما را می‌بینند که آن را در دفترچه تلفن خود ذخیره داشته باشند یا تنظیمات حریم خصوصی شما به آن‌ها اجازه دیدن شماره تلفنتان را بدهد. شما می‌توانید این گزینه را در قسمت تنظیمات > حریم خصوصی و امنیت > شماره تلفن تنظیم کنید.</string>
 <string name="PhoneNumberChange2">تغییر شماره تلفن</string>
@@ -10116,7 +10116,7 @@
 <string name="UserAddedAsAdminHint">**⁨%1$s⁩** به عنوان مدیر اضافه شد</string>
 <string name="UserAffiliateProgramRowText">لینک‌هایی به برنامک‌ها را توزیع کنید و سهمی از درآمد آن‌ها را در واحد ستاره دریافت کنید.</string>
 <string name="UserAffiliateProgramRowTitle">دریافت ستاره</string>
-<string name="UserBio">بیوگرافی</string>
+<string name="UserBio">بیوش</string>
 <string name="UserBioDetail">چند کلمه درباره خودتان اضافه کنید</string>
 <string name="UserBioInfo">شما می‌توانید چند خط درباره خودتان اضافه کنید. در قسمت تنظیمات، انتخاب کنید که چه کسانی بتوانند بیوگرافی شما را مشاهده کنند.</string>
 <string name="UserBirthdayHint">🎂 می‌توانید به مناسبت تولد امروز ⁨%1$s⁩، برای او هدیه‌ای ارسال کنید.</string>
