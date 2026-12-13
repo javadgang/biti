@@ -2012,10 +2012,10 @@
 <string name="CalendarWeekNameShortWednesday">چ</string>
 <string name="Call">تماس</string>
 <string name="CallAgain">تماس مجدد</string>
-<string name="CallAgainAvailableIn">شما می‌توانید ظرف ⁨%2$02d⁩:⁨%1$d⁩ دوباره درخواست تماس صوتی کنید.</string>
+<string name="CallAgainAvailableIn">ببین میتونی بعد از ⁨%2$02d⁩:⁨%1$d⁩ دوباره تماس تلفنی درخواست کنی</string>
 <string name="CallAlert">آیا از برقراری تماس با **⁨%1$s⁩** اطمینان دارید؟</string>
 <string name="CallAlertTitle">تماس صوتی</string>
-<string name="CallAvailableIn">شما می‌توانید ظرف %1$s درخواست تماس صوتی کنید</string>
+<string name="CallAvailableIn">میتونی بعد از %1$s تماس صوتی بخوای</string>
 <string name="CallAvailableIn2">ایتا می‌تواند طی ⁨%1$d⁩:⁨%2$02d⁩ با شما تماس بگیرد</string>
 <string name="CallBack">تماس</string>
 <string name="CallEmojiKeyTooltip">در صورتی که ایموجی‌های روی صفحه ⁨%1$s⁩ با این ایموجی‌ها یکسان باشد، این تماس 100%% امن است.</string>
@@ -2710,7 +2710,7 @@
 <string name="ContactsSent">مخاطبین به سرور ارسال شدند.</string>
 <string name="ContentRestricted">محتوا محدود</string>
 <string name="ContentUnrestricted">محتوا بدون محدودیت</string>
-<string name="Continue">ادامه</string>
+<string name="Continue">Continue</string>
 <string name="ContinueOnThisLanguage">با زبان فارسی ادامه دهید</string>
 <string name="Contrast">کنتراست</string>
 <string name="ConvertGroupAlert">این عمل بازگشت‌ناپذیر است. امکان بازگرداندن یک ابرگروه به یک گروه عادی وجود ندارد.</string>
@@ -3355,7 +3355,7 @@
 <string name="Enhance">بهبود</string>
 <string name="EnjoyngAnimations">**oo** در حال مشاهده ⁨%1$s⁩</string>
 <string name="EnterChannelName">نام کانال</string>
-<string name="EnterCode">کد را وارد کنید</string>
+<string name="EnterCode">بزن کدو</string>
 <string name="EnterCurrentPasscode">گذواژه فعلی را وارد کنید</string>
 <string name="EnterDialogPassword">گذرواژه گفتگوهای خود را وارد کنید</string>
 <string name="EnterGroupNamePlaceholder">نام گروه را وارد کنید</string>
@@ -7896,7 +7896,7 @@
 <string name="Reposts_other">⁨%d⁩ بازنشر</string>
 <string name="RequestAnotherSMS">درخواست پیامک دیگر</string>
 <string name="RequestCallButton">برای دریافت کد با من تماس بگیر</string>
-<string name="RequestMissedCall">دریافت کد از طریق تماس تلفنی</string>
+<string name="RequestMissedCall">بزنگیم بهت کدو در گوشت بگیم ؟</string>
 <string name="RequestSmsButton">کد را از طریق پیامک دریافت کنید</string>
 <string name="RequestToJoinChannel">درخواست عضویت در کانال</string>
 <string name="RequestToJoinChannelApproved">با درخواست شما برای عضویت در کانال موافقت شد</string>
@@ -8432,13 +8432,13 @@
 <string name="SendingVideoStatus">در حال ارسال ویدیو...</string>
 <string name="SensitiveContentSettingsToast">می‌توانید امکان مشاهده محتوای حساس را در قسمت **تنظیمات گفتگو > نمایش محتوای 18+** به‌روزرسانی کنید.</string>
 <string name="SentAppCode">ما کد را به برنامه‌ **ایتا** در دستگاه دیگرتان ارسال کرده‌ایم.</string>
-<string name="SentAppCodeTitle">پیام‌های ایتا خود را بررسی کنید</string>
-<string name="SentAppCodeWithPhone">ما کد را به **برنامه ایتا** برای شماره تلفن ⁨%1$s⁩ در دستگاه دیگرتان ارسال کرده‌ایم.</string>
+<string name="SentAppCodeTitle"> پیام های ایتاتو چک کن</string>
+<string name="SentAppCodeWithPhone"> بچه های زحمتکشمون کد رو به شمارت یعنی ⁨%1$s⁩ تو اونیکی دستگاهت ارسال کردیم</string>
 <string name="SentCallCode">ما با شماره تلفن شما **⁨%1$s⁩** تماس می‌گیریم. لطفاً به این تماس پاسخ ندهید. ایتا همه چیز را به صورت خودکار پردازش خواهد کرد.</string>
-<string name="SentCallOnly">ما در حال تماس با شماره تلفن شما **⁨%1$s⁩** برای خواندن کد هستیم.</string>
+<string name="SentCallOnly"> ببین دیگه از بچه های زحمتکشمون چی میخوای به **⁨%1$s⁩** زنگ زدیم داریم کدو در گوشت میگیم.</string>
 <string name="SentFragmentCode">کد مربوط به ⁨%1$s⁩ را از قسمت Numbers در Fragment دریافت کنید.</string>
-<string name="SentSmsCode">ما پیامکی حاوی کد فعال‌سازی به شماره تلفن شما **⁨%1$s⁩** ارسال کرده‌ایم.</string>
-<string name="SentSmsCodeTitle">کد را وارد کنید</string>
+<string name="SentSmsCode">بچه هامون یه کدی رو به این شماره یعنی **⁨%1$s⁩** ارسال کردن تو کادر های زیر بنویس اون کد لامصبو</string>
+<string name="SentSmsCodeTitle">بزن کدو</string>
 <string name="September">سپتامبر</string>
 <string name="ServerErrorViewers">اطلاعات مربوط به مشاهده کنندگان ثبت نشده است.</string>
 <string name="ServerErrorViewersFull">اطلاعات مربوط به سایر مشاهده کنندگان ثبت نشده است.</string>
@@ -8687,7 +8687,7 @@
 <string name="SmsActiveSim">سیم‌کارت فعال</string>
 <string name="SmsAirplaneMode">حالت هواپیما</string>
 <string name="SmsAllowInternational">همچنین به خارج از کشور پیامک ارسال شود</string>
-<string name="SmsAvailableIn">شما می‌توانید ظرف ⁨%1$d⁩:⁨%2$02d⁩ درخواست پیامک کنید</string>
+<string name="SmsAvailableIn">می‌تونی بعد از ⁨%1$d⁩:⁨%2$02d⁩ پیامک</string>
 <string name="SmsAvailableIn2">شما می‌توانید پیامک دیگری را طی ⁨%1$d⁩:⁨%2$02d⁩ درخواست کنید</string>
 <string name="SmsCostsInfo">لطفاً برای هرگونه هزینه پیامکی که ممکن است متحمل شوید، به تعرفه شماره تلفن خود مراجعه کنید</string>
 <string name="SmsDeactivate">غیرفعال کردن پرمیوم برای پیامک</string>
@@ -9100,7 +9100,7 @@
 <string name="StartShortDayAt">"d MMM'،' hh:mm:ss"</string>
 <string name="StartShortDayYearAt">"d MMM yyyy'،' hh:mm:ss"</string>
 <string name="StartShortTodayAt">"'امروز،' hh:mm:ss"</string>
-<string name="StartText">کد کشورتو بزن و بعدش شمارتو بنویس (نه انگار که ایتا جهانیه!)</string>
+<string name="StartText">کد کشورتو بزن و بعدش شمارتو بنویس (نه اینکه ایتا خیلی جهانیه!)</string>
 <string name="StartTextPasskey">لطفاً شماره تلفن خود را وارد کنید یا **با کلید عبور وارد شوید >**</string>
 <string name="StartTodayAt">"'شروع امروز در' hh:mm:ss"</string>
 <string name="StartVoipChannel">شروع پخش زنده</string>
@@ -9162,7 +9162,7 @@
 <string name="StickersStickerEditedInSetToast">استیکر در بسته استیکر ⁨%1$s⁩ ویرایش شد.</string>
 <string name="Stickers_one">⁨%1$d⁩ استیکر</string>
 <string name="Stickers_other">⁨%1$d⁩ استیکر</string>
-<string name="Stop">متوقف کردن</string>
+<string name="Stop">واستا</string>
 <string name="StopAllLocationSharings">متوقف کردن همه</string>
 <string name="StopDownload">متوقف کردن دانلود</string>
 <string name="StopLiveLocation">متوقف کردن به اشتراک گذاری موقعیت مکانی</string>
@@ -9180,7 +9180,7 @@
 <string name="StopQuiz">متوقف کردن آزمون</string>
 <string name="StopQuizAlertText">در صورتی که اکنون این آزمون را متوقف کنید، کسی قادر به ثبت پاسخ برای آن نخواهد بود. این عمل بازگشت‌ناپذیر است.</string>
 <string name="StopQuizAlertTitle">آزمون متوقف شود؟</string>
-<string name="StopVerification">آیا می‌خواهید فرآیند تأیید را متوقف کنید؟</string>
+<string name="StopVerification">نمیخوای وارد حسابت بشی؟</string>
 <string name="StorageCleared">فضای ذخیره‌سازی پاک شد</string>
 <string name="StorageCleared2">تمامی رسانه‌ها می‌توانند در صورت نیاز، دوباره از ابر ایتا دانلود شوند.</string>
 <string name="StoragePath">مسیر ذخیره‌سازی</string>
