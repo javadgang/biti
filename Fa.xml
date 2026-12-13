@@ -657,7 +657,7 @@
 <string name="AppIconTurbo">توربو</string>
 <string name="AppIconVintage">کلاسیک</string>
 <string name="AppLocked">ایتا قفل شد</string>
-<string name="AppName">بیتی</string>
+<string name="AppName">ایتا</string>
 <string name="AppNameBeta">ایتا بتا</string>
 <string name="AppStore">App Store</string>
 <string name="AppUpdate">به‌روزرسانی ایتا</string>
@@ -5563,7 +5563,7 @@
 <string name="MainProfileVideoSetHint">این اکنون عکس پروفایل اصلی شماست.</string>
 <string name="MainTabsAppCenter">مثلا ربات</string>
 <string name="MainTabsCalls">تماس‌ها</string>
-<string name="MainTabsChats">گفتگوها</string>
+<string name="MainTabsChats">چتات</string>
 <string name="MainTabsContacts">مخاطبین</string>
 <string name="MainTabsExplore">اکسپلور</string>
 <string name="MainTabsProfile">پروفایل</string>
@@ -9718,7 +9718,7 @@
 <string name="TermsOfServiceLogin">در صورت ثبت نام، شما با *شرایط و ضوابط خدمات* موافقت می‌کنید.</string>
 <string name="TermsOfServiceUrl">https://eitaa.org/tos</string>
 <string name="TermsOfUse">شرایط و ضوابط استفاده</string>
-<string name="TextCopied">متن در حافظه کپی شد.</string>
+<string name="TextCopied">اسکی رفتی حالا تو کلیپ‌بوردت هس</string>
 <string name="TextPlaceholder">افزودن متن</string>
 <string name="TextSelectionHint">بر روی یک **کلمه** نگه دارید، سپس نشانگر را حرکت داده تا متن بیشتری را کپی یا نقل قول کنید.</string>
 <string name="TextSizeHeader">اندازه متن پیام</string>
