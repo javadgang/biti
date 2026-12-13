@@ -38,7 +38,7 @@
 <string name="AccActionMessageOptions">گزینه‌های پیام</string>
 <string name="AccActionOnceActivate">فعال کردن یک بار پخش</string>
 <string name="AccActionOnceDeactivate">غیرفعال کردن یک بار پخش</string>
-<string name="AccActionOpenFile">باز کردنفایل</string>
+<string name="AccActionOpenFile">باز کردن فایل</string>
 <string name="AccActionOpenForwardedOrigin">منبع هدایت شده</string>
 <string name="AccActionOpenTranscription">باز کردن رونویسی صدا</string>
 <string name="AccActionPause">مکث</string>
