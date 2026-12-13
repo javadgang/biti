@@ -434,7 +434,7 @@
 <string name="AddAnOptionInfo">شما می‌توانید ⁨%1$s⁩ اضافه کنید.</string>
 <string name="AddAnOptionInfoMax">شما بیشترین تعداد گزینه‌ها را اضافه کرده‌اید.</string>
 <string name="AddAnotherAccount">یه حساب دیگه اضاف کن</string>
-<string name="AddAnotherAccountInfo">سایر حساب‌های کاربری ایتا را متصل نموده و به راحتی از هر یک از آن‌ها استفاده کنید.</string>
+<string name="AddAnotherAccountInfo">بازم اکانت اضاف کن رودروایسی که با ایتا نداریم مشکلت اگه جائه خب سیم‌کارت بخر وارد ایتا شو</string>
 <string name="AddAsAdmin">افزودن به عنوان مدیر</string>
 <string name="AddBannedErrorAdmin">شما نمی‌توانید این کاربر را محروم کنید زیرا او در این گروه مدیر است و شما اجازه کسر مقام او را ندارید.</string>
 <string name="AddBirthday">افزودن تاریخ تولد</string>
@@ -619,7 +619,7 @@
 <string name="AllowReadCallAndLog">لطفاً به ایتا اجازه دریافت تماس را بدهید تا ما بتوانیم به صورت خودکار کدتان را برای شما وارد کنیم.</string>
 <string name="AllowReadCallLog">لطفاً به ایتا اجازه خواندن گزارش تماس را بدهید تا ما بتوانیم به‌ صورت خودکار کدتان را برای شما وارد کنیم.</string>
 <string name="AlmostDone">تفریباً انجام شد!</string>
-<string name="AlternativeOptions">گزینه‌های دیگر</string>
+<string name="AlternativeOptions">منو بازه :</string>
 <string name="AlwaysAllow">همیشه اجازه داده شود</string>
 <string name="AlwaysAsk">هنگام شروع پرسیده شود</string>
 <string name="AlwaysResume">همیشه از جایی که متوقف شده ادامه بده</string>
@@ -1794,7 +1794,7 @@
 <string name="BrowserSettingsAddHint">URL را وارد کنید</string>
 <string name="BrowserSettingsAddText">دامنه‌ای که نمی‌خواهید در مرورگر درون‌برنامه باز شود را وارد کنید.</string>
 <string name="BrowserSettingsAddTitle">افزودن وبسایت</string>
-<string name="BrowserSettingsCacheClear">پاک کردن حافظه پنهان</string>
+<string name="BrowserSettingsCacheClear">داده هاتو بپاک</string>
 <string name="BrowserSettingsCacheClearText">آیا از پاک کردن حافظه پنهان مرورگر⁨%s⁩ اطمینان دارید؟</string>
 <string name="BrowserSettingsCookiesClear">پاک کردن کوکی‌ها</string>
 <string name="BrowserSettingsCookiesClearText">آیا از پاک کردن کوکی‌های مرورگر⁨%s⁩ اطمینان دارید؟ با این کار ممکن است از حساب کاربری خود در برخی از وبسایت‌ها خارج شوید.</string>
@@ -2547,11 +2547,11 @@
 <string name="ChromecastStartedTo">استریم رسانه به ⁨%s⁩ شروع شد.</string>
 <string name="Clear">پاک کردن</string>
 <string name="ClearButton">پاک کردن همه</string>
-<string name="ClearCache">پاک کردن حافظه پنهان</string>
-<string name="ClearCacheFewChatsTitle">پاک کردن حافظه پنهان ⁨%1$s⁩</string>
+<string name="ClearCache">داده هاتو بپاک</string>
+<string name="ClearCacheFewChatsTitle">داده هاتو بپاک ⁨%1$s⁩</string>
 <string name="ClearCacheForChat">آیا از حذف داده‌های کش شده برای گفتگوی انتخاب شده اطمینان دارید؟</string>
 <string name="ClearCacheForChats">آیا از حذف داده‌های کش شده مربوط به گفتگوهای انتخاب شده اطمینان دارید؟</string>
-<string name="ClearCacheInfo">فضای ذخیره‌سازی دستگاه خود آزاد کنید؛ رسانه‌های شما در ابر باقی خواهند ماند.</string>
+<string name="ClearCacheInfo">دستگات حافظش پر شده سر همین میخوای ایتا رو پاک کنی؟ داده هاتو بپاک جا وامیشه نگران پیاما هم نباش رو ابر میمونه</string>
 <string name="ClearDownloadsList">پاک کردن لیست دانلود</string>
 <string name="ClearEitaaCache">پاک کردن حافظه پنهان ایتا</string>
 <string name="ClearFewChatsTitle">پاک کردن ⁨%1$s⁩</string>
@@ -2569,7 +2569,7 @@
 <string name="ClearHistoryTitleMultiple_other">لغو ذخیره پیام‌ها از ⁨%d⁩ گفتگو</string>
 <string name="ClearHistoryTitleSingle2">لغو ذخیره پیام‌ها</string>
 <string name="ClearLocalDatabase">پاک کردن پایگاه داده محلی</string>
-<string name="ClearMediaCache">پاک کردن حافظه پنهان</string>
+<string name="ClearMediaCache">داده هاتو بپاک</string>
 <string name="ClearOtherSessionsHelp">از حساب کاربری در همه دستگاه‌ها بجز این دستگاه خارج می‌شود.</string>
 <string name="ClearOtherWebSessionsHelp">شما می‌توانید به وبسایت‌هایی که از ورود با حساب کاربری ایتا پشتیبانی می‌کنند وارد شوید.</string>
 <string name="ClearQuote">پاک کردن نقل قول</string>
@@ -8478,8 +8478,8 @@
 <string name="SetIntroSticker">تنظیم استیکر مقدمه</string>
 <string name="SetMyProfilePhotoAvatarConstructor">تنظیم عکس من</string>
 <string name="SetNewPassword">تنظیم گذرواژه جدید</string>
-<string name="SetPasscode">تنظیم گذرواژه</string>
-<string name="SetPasscodeInfo">برنامه را با یک گذرواژه قفل کنید تا دیگران قادر به باز کردن آن نباشند.</string>
+<string name="SetPasscode">یه گذرواژه بزار</string>
+<string name="SetPasscodeInfo">اگه امنیت بحثته یه گذرواژه بزار خفن که دیگه کسی وارد ایتات نشه</string>
 <string name="SetPhoto">تنظیم عکس</string>
 <string name="SetPhotoFor">تنظیم عکس برای ⁨%s⁩</string>
 <string name="SetPhotoForRest">تنظیم عکس عمومی</string>
