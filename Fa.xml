@@ -419,7 +419,7 @@
 <string name="AdReported">ما این تبلیغ را بررسی می‌کنیم تا اطمینان حاصل کنیم که با **سیاست‌‌ها و دستورالعمل‌های تبلیغات** ما مطابقت داشته باشد.</string>
 <string name="Add">افزودن</string>
 <string name="AddACaption">افزودن توضیحات</string>
-<string name="AddAccount">افزودن حساب کاربری</string>
+<string name="AddAccount">یه حساب اضاف کن</string>
 <string name="AddAccountInfo1_one">می‌توانید ⁨%d⁩ حساب کاربری دیگر اضافه کنید.</string>
 <string name="AddAccountInfo1_other">می‌توانید ⁨%d⁩ حساب کاربری دیگر اضافه کنید.</string>
 <string name="AddAccountInfo2_one">با خرید اشتراک **ایتا پرمیوم**، از حداکثر ⁨%d⁩ حساب کاربری استفاده کنید.</string>
@@ -433,7 +433,7 @@
 <string name="AddAnOption">افزودن گزینه...</string>
 <string name="AddAnOptionInfo">شما می‌توانید ⁨%1$s⁩ اضافه کنید.</string>
 <string name="AddAnOptionInfoMax">شما بیشترین تعداد گزینه‌ها را اضافه کرده‌اید.</string>
-<string name="AddAnotherAccount">افزودن حساب کاربری دیگر</string>
+<string name="AddAnotherAccount">یه حساب دیگه اضاف کن</string>
 <string name="AddAnotherAccountInfo">سایر حساب‌های کاربری ایتا را متصل نموده و به راحتی از هر یک از آن‌ها استفاده کنید.</string>
 <string name="AddAsAdmin">افزودن به عنوان مدیر</string>
 <string name="AddBannedErrorAdmin">شما نمی‌توانید این کاربر را محروم کنید زیرا او در این گروه مدیر است و شما اجازه کسر مقام او را ندارید.</string>
@@ -561,7 +561,7 @@
 <string name="AffiliateProgramLinkCopiedText">این لینک را به اشتراک بگذارید و **⁨%1$s⁩** از مقداری که افراد استفاده کننده از آن، در **⁨%2$s⁩** خرج می‌کنند را دریافت کنید!</string>
 <string name="AffiliateProgramLinkCopiedTitle">لینک در حافظه کپی شد</string>
 <string name="AffiliateProgramStart">شروع برنامه همکاری در فروش</string>
-<string name="AffiliateProgramStartAlertButton">شروع</string>
+<string name="AffiliateProgramStartAlertButton">استارت</string>
 <string name="AffiliateProgramStartAlertText">پس از آن که برنامه همکاری در فروش را آغاز کنید، دیگر نمی‌توانید کمیسیون یا مدت زمان آن را کاهش دهید. فقط می‌توانید این پارامترها را افزایش داده یا به برنامه پایان دهید. با این کار، تمامی لینک‌های ارجاعی که قبلاً توزیع شده‌اند، غیرفعال خواهند شد.</string>
 <string name="AffiliateProgramStartAvailableIn">در دسترس پس از ⁨%s⁩</string>
 <string name="AffiliateProgramStartInfo">با ایجاد برنامه همکاری در فروش، شما با **شرایط و ضوابط** برنامه‌های همکاری در فروش موافقت می‌کنید.</string>
@@ -1085,7 +1085,7 @@
 <string name="BirthdayYesterday">تولدهای دیروز</string>
 <string name="BizBotManage">مدیریت ربات</string>
 <string name="BizBotRemove">حذف ربات از این گفتگو</string>
-<string name="BizBotStart">شروع</string>
+<string name="BizBotStart">استارت</string>
 <string name="BizBotStatusManages">ربات این گفتگو را مدیریت می‌کند</string>
 <string name="BizBotStatusStopped">ربات مکث شد</string>
 <string name="BizBotStop">متوقف کردن</string>
@@ -1721,7 +1721,7 @@
 <string name="BotStarsWithdrawMinLimit_other">نمی‌توانید کمتر از **⁨%d⁩ ستاره** برداشت کنید.</string>
 <string name="BotStarsWithdrawPlaceholder">تعداد مورد نظر برای برداشت را وارد کنید</string>
 <string name="BotStarsWithdrawalToast">برداشت بعدی**⁨%s⁩** دیگر امکان‌پذیر خواهد شد.</string>
-<string name="BotStart">شروع</string>
+<string name="BotStart">استارت</string>
 <string name="BotStart2">شروع ربات</string>
 <string name="BotStatsStars">ستاره</string>
 <string name="BotStatsTON">تان‌کوین</string>
@@ -2069,7 +2069,7 @@
 <string name="CancelPasswordQuestion">آیا از لغو راه‌اندازی تأیید دو مرحله‌ای اطمینان دارید؟</string>
 <string name="CancelPasswordReset">فرآیند بازنشانی گذرواژه لغو شود؟ در صورتی که بعداً درخواست بازنشانی جدیدی دهید، 7 روز دیگر طول خواهید کشید.</string>
 <string name="CancelPasswordResetNo">خیر</string>
-<string name="CancelPasswordResetYes">بله</string>
+<string name="CancelPasswordResetYes">آرع</string>
 <string name="CancelPollAlertText">آیا از حذف این نظرسنجی اطمینان دارید؟</string>
 <string name="CancelPollAlertTitle">نظرسنجی حذف شود؟</string>
 <string name="CancelRegistration">لغو ثبت نام</string>
@@ -2106,7 +2106,7 @@
 <string name="ChangePermissions">تغییر اختیارات</string>
 <string name="ChangePhoneHelp">شماره جدید شما کد تأیید را از طریق تماس یا پیامک دریافت خواهد کرد.</string>
 <string name="ChangePhoneNewNumber">شماره تلفن جدید</string>
-<string name="ChangePhoneNumber">تغییر شماره تلفن</string>
+<string name="ChangePhoneNumber">عوض کردن شمارت</string>
 <string name="ChangePhoneNumberInfo">حساب کاربری، گفتگو‌ها و رسانه‌های خود را به شماره جدیدی انتقال دهید.</string>
 <string name="ChangePhoneNumberOccupied">شماره تلفن ⁨%1$s⁩ در حال حاضر به یک حساب کاربری ایتا متصل شده است. لطفاً پیش از استفاده از شماره جدید، آن حساب کاربری را حذف کنید.</string>
 <string name="ChangePhoneNumberSuccessWithPhone">شماره تلفن شما با موفقیت به ⁨%1$s⁩ تغییر یافت.</string>
@@ -2223,7 +2223,7 @@
 <string name="ChannelDeleteMenu">حذف کانال</string>
 <string name="ChannelDeletedUndo">کانال حذف شد.</string>
 <string name="ChannelDescriptionChanged">توضیحات کانال به‌روزرسانی شد.</string>
-<string name="ChannelEdit">ویرایش</string>
+<string name="ChannelEdit">ادیت</string>
 <string name="ChannelEditPermissions">ویرایش اختیارات</string>
 <string name="ChannelEmojiStatus">ایموجی وضعیت کانال</string>
 <string name="ChannelEmojiStatusInfo">وضعیتی را انتخاب کنید تا در کنار نام کانال نمایش داده شود.</string>
@@ -2493,8 +2493,8 @@
 <string name="CheckPhoneNumberInfo">جهت اطمینان از این که همیشه بتوانید وارد حساب کاربری ایتا خود شوید، شماره تلفن خود را به‌روز نگه دارید. **بیشتر بدانید**</string>
 <string name="CheckPhoneNumberLearnMoreUrl">https://eitaa.org/faq#q-i-have-a-new-phone-number-what-do-i-do</string>
 <string name="CheckPhoneNumberNo">خیر</string>
-<string name="CheckPhoneNumberYes">بله</string>
-<string name="CheckPhoneNumberYes2">👍 بله</string>
+<string name="CheckPhoneNumberYes">آرع</string>
+<string name="CheckPhoneNumberYes2">👍 آرع</string>
 <string name="CheckPrivacyCallsText">شما کسانی که می‌توانند برای شما پیام ارسال کنند را محدود کرده‌اید، اما همچنان هر کسی می‌تواند با شما تماس بگیرد. آیا تمایل دارید این تنظیمات را بررسی کنید؟</string>
 <string name="CheckPrivacyCallsTitle">تنظیمات تماس</string>
 <string name="CheckPrivacyInviteText">شما کسانی که می‌توانند برای شما پیام ارسال کنند را محدود کرده‌اید، اما همچنان هر کسی می‌تواند شما را به گروه‌ها و کانال‌ها دعوت کند. آیا تمایل دارید این تنظیمات را بررسی کنید؟</string>
@@ -2662,7 +2662,7 @@
 <string name="ConferenceEncryptedInfo">این ایموجی‌ها نمایانگر کلید رمزگذاری هستند. آن‌ها باید برای تمامی شرکت کنندگان یکسان باشند و هرگاه کسی به تماس بپیوندد یا آن را ترک کند، تغییر خواهند کرد.</string>
 <string name="ConferenceEncryptedSyncing">رمزگذاری شده به صورت سرتاسر</string>
 <string name="Confirm">تأیید</string>
-<string name="ConfirmCorrectNumber">آیا این شماره درست است؟</string>
+<string name="ConfirmCorrectNumber">شمارت درسته ؟</string>
 <string name="ConfirmCreatePasscode">گذرواژه خود را مجدداً وارد کنید</string>
 <string name="ConfirmSensitiveContentText">تأیید کنید که بیشتر از 18 سال سن دارید و تنظیمات خود را به‌روزرسانی کنید تا بتوانید محتوای صریح و حساس احتمالی را مشاهده کنید.</string>
 <string name="ConfirmSensitiveContentTitle">محتوای 18+</string>
@@ -3117,9 +3117,9 @@
 <string name="DynamicPackOrderInfo">بسته‌های استیکر اخیراً استفاده شده به صورت خودکار بالای سایر بسته‌ها قرار داده می‌شوند.</string>
 <string name="DynamicPackOrderOff">مرتب‌سازی پویا غیرفعال شد</string>
 <string name="DynamicPackOrderOffInfo">در هنگام ارسال یک استیکر، بسته‌های استیکر دیگر به صورت خودکار مرتب‌سازی نخواهند شد.</string>
-<string name="Edit">ویرایش</string>
+<string name="Edit">ادیت</string>
 <string name="EditAccountInfo2">حساب کاربری</string>
-<string name="EditAccountInfoHeader">اطلاعات شما</string>
+<string name="EditAccountInfoHeader">زار و زندگی مهمت تو ایتا</string>
 <string name="EditAdmin">اختیارات مدیر</string>
 <string name="EditAdminAddAdmins">افزودن مدیران جدید</string>
 <string name="EditAdminAddRemoveUsers">افزودن یا حذف کاربران</string>
@@ -3193,9 +3193,9 @@
 <string name="EditOfferTime">ویرایش زمان</string>
 <string name="EditPack">ویرایش</string>
 <string name="EditPhoto">باز کردن در ویرایشگر</string>
-<string name="EditProfileBio">بیوگرافی شما</string>
-<string name="EditProfileBioHint">درباره خودتان بنویسید...</string>
-<string name="EditProfileBioInfo">شما می‌توانید چند خط درباره خودتان اضافه کنید. هرکس که پروفایل شما را مشاهده کند این متن را خواهد دید.</string>
+<string name="EditProfileBio">بیوت</string>
+<string name="EditProfileBioHint">چرت و پرتتاتو اینجا بنویس</string>
+<string name="EditProfileBioInfo">ببین هرچی که میخوای رو درباره خودت بنوید ولی چرت و پرت ننویس مثلا یکی نوشته بود : من پرنسس بابامم انگار که ما زامبی ننمونیم</string>
 <string name="EditProfileBirthday">تولد شما</string>
 <string name="EditProfileBirthdayAdd">افزودن</string>
 <string name="EditProfileBirthdayButton">ذخیره</string>
@@ -3212,18 +3212,18 @@
 <string name="EditProfileChannelStartNew">شروع کانال</string>
 <string name="EditProfileChannelTitle">کانال شخصی</string>
 <string name="EditProfileChannelTitleAdd">افزودن کانال شخصی</string>
-<string name="EditProfileFirstName">نام</string>
+<string name="EditProfileFirstName">اسمت</string>
 <string name="EditProfileHours">تغییر ساعات باز بودن</string>
-<string name="EditProfileLastName">نام خانوادگی</string>
+<string name="EditProfileLastName">فامیلیت</string>
 <string name="EditProfileLocation">تغییر موقعیت مکانی</string>
-<string name="EditProfileName">نام شما</string>
+<string name="EditProfileName">اسمت</string>
 <string name="EditSticker">ویرایش استیکر</string>
 <string name="EditStickerPack">ویرایش بسته استیکر</string>
 <string name="EditStickers">ویرایش استیکرها</string>
 <string name="EditStory">ویرایش استوری</string>
 <string name="EditThemeColors">ویرایش رنگ‌ها</string>
 <string name="EditThemeTitle">ویرایش پوسته</string>
-<string name="EditToDo">ویرایش</string>
+<string name="EditToDo">ادیت</string>
 <string name="EditTopic">ویرایش موضوع</string>
 <string name="EditTopicHide">نمایش در موضوع‌ها</string>
 <string name="EditTopicHideInfo">در صورتی که موضوع «عمومی» پنهان باشد، اعضای گروه می‌توانند برای مشاهده آن، در لیست موضوع‌ها به سمت پایین بکشند.</string>
@@ -3867,7 +3867,7 @@
 <string name="ForceSetPasswordAlertMessageShort_other">در صورتی که گذرواژه‌ای تنظیم نکنید، فقط می‌توانید از طریق پیامک هر ⁨%1$s⁩ روز یک بار وارد حساب کاربری خود شوید. بدون گذرواژه ادامه می‌دهید؟</string>
 <string name="ForceSetPasswordAlertMessage_one">بدون گذرواژه ادامه می‌دهید؟ در صورتی که گذرواژه‌ای تنظیم نکنید، فقط می‌توانید از طریق پیامک **هر ⁨%1$s⁩ روز** یک بار وارد حساب کاربری خود شوید.</string>
 <string name="ForceSetPasswordAlertMessage_other">بدون گذرواژه ادامه می‌دهید؟ در صورتی که گذرواژه‌ای تنظیم نکنید، فقط می‌توانید از طریق پیامک **هر ⁨%1$s⁩ روز** یک بار وارد حساب کاربری خود شوید.</string>
-<string name="ForceSetPasswordCancel">بله، اطمینان دارم</string>
+<string name="ForceSetPasswordCancel">آرع، اطمینان دارم</string>
 <string name="ForgotPasscode">گذرواژه را فراموش کرده‌اید؟</string>
 <string name="ForgotPasscodeInfo">در صورتی که گذرواژه خود را فراموش کرده‌اید، لطفاً برنامه را حذف کرده و مجدداً آن را نصب نمایید. تمامی گفتگوهای محرمانه از دست خواهند رفت.</string>
 <string name="ForgotPassword">گذرواژه را فراموش کرده‌اید؟</string>
@@ -4104,7 +4104,7 @@
 <string name="Gift2AuctionTableCurrentRoundsTwoDuration_one">هر یک ⁨%1$d⁩ دقیقه</string>
 <string name="Gift2AuctionTableCurrentRoundsTwoDuration_other">هر یک ⁨%1$d⁩ دقیقه</string>
 <string name="Gift2AuctionTableEnded">پایان</string>
-<string name="Gift2AuctionTableStarted">شروع</string>
+<string name="Gift2AuctionTableStarted">استارت</string>
 <string name="Gift2AuctionTapToBidMore">برای پیشنهاد قیمت بیشتر، بزنید</string>
 <string name="Gift2AuctionTimeLeft">⁨%s⁩ باقی مانده</string>
 <string name="Gift2AuctionTop3Winners">3 برنده برتر</string>
@@ -4730,7 +4730,7 @@
 <string name="GiftThemesSetByOther">**⁨%1$s⁩**، **⁨%2$s⁩** را به عنوان پوسته جدید این گفتگو تنظیم کرد.</string>
 <string name="GiftThemesSetByYou">**شما**، **⁨%s⁩** را به عنوان پوسته جدید این گفتگو تنظیم کردید.</string>
 <string name="GiftThemesSetIn">تنظیم به عنوان پوسته در...</string>
-<string name="GiftThemesSetInReuseConfirm">بله</string>
+<string name="GiftThemesSetInReuseConfirm">آرع</string>
 <string name="GiftThemesSetInReuseInfo">این هدیه در حال حاضر به عنوان پوسته شما در گفتگو با **⁨%s⁩** تنظیم شده است. آیا از آنجا حذف شده و در اینجا استفاده شود؟</string>
 <string name="GiftTopAction">**⁨%1$s⁩**، این هدیه را در **⁨%2$s⁩** برای شما ارسال کرد</string>
 <string name="GiftValue2">ارزش</string>
@@ -5526,9 +5526,9 @@
 <string name="LockDialogues">قفل گفتگوها</string>
 <string name="LockThisChat">قفل کردن گفتگو</string>
 <string name="LockedChats">گفتگوهای قفل شده</string>
-<string name="LogOut">خروج از حساب کاربری</string>
+<string name="LogOut">از اکانتت برو بیرون</string>
 <string name="LogOutInfo">خروج از حساب کاربری تمامی گفتگوهای محرمانه را غیرفعال ‌می‌کند.</string>
-<string name="LogOutTitle">خروج از حساب کاربری</string>
+<string name="LogOutTitle">از اکانتت برو بیرون</string>
 <string name="LoginAccessibilityCountryCode">کد کشور</string>
 <string name="LoginAttempts">تلاش‌های ناتمام جهت ورود به حساب کاربری</string>
 <string name="LoginAttemptsInfo">دستگاه‌های بالا هیچ گونه دسترسی به حساب کاربری شما ندارند. در این دستگاه‌ها کد به درستی وارد شده، اما گذرواژه دو مرحله‌ای درست وارد نشد.</string>
@@ -6522,7 +6522,7 @@
 <string name="PaintCircle">دایره</string>
 <string name="PaintDelete">حذف</string>
 <string name="PaintDuplicate">تکرار</string>
-<string name="PaintEdit">ویرایش</string>
+<string name="PaintEdit">ادیت</string>
 <string name="PaintPaletteGrid">جدول</string>
 <string name="PaintPaletteSliders">اسلایدر</string>
 <string name="PaintPaletteSlidersBlue">آبی</string>
@@ -7523,7 +7523,7 @@
 <string name="ProfileTabSetAsMain">تنظیم به عنوان زبانه اصلی</string>
 <string name="ProfileUnofficialSecurityRisk">⁨%s⁩ از یک کلاینت غیررسمی ایتا استفاده می‌کند — پیام‌ها به این کاربر ممکن است امنیت پایین‌تری داشته باشند.</string>
 <string name="ProfileUsernameEdit">تغییر نام کاربری</string>
-<string name="ProfileUsernameSet">تنظیم نام کاربری</string>
+<string name="ProfileUsernameSet">تنظیم آیدی</string>
 <string name="PromoteUrl">https://ads.eitaa.org</string>
 <string name="ProximityAlertCancelled">اعلان مجاورت لغو شد</string>
 <string name="ProximityAlertSet">تنظیم اعلان مجاورت</string>
@@ -7720,7 +7720,7 @@
 <string name="Recipient_one">⁨%1$d⁩ دریافت کننده</string>
 <string name="Recipient_other">⁨%1$d⁩ دریافت کننده</string>
 <string name="RecorderEditCover">کاور استوری</string>
-<string name="RecorderEditStory">ویرایش</string>
+<string name="RecorderEditStory">ادیت</string>
 <string name="RecorderNewStory">استوری جدید</string>
 <string name="RecorderRepost">بازنشر</string>
 <string name="RecordingAudio">در حال ضبط صدا...</string>
@@ -8501,7 +8501,7 @@
 <string name="SetUrlPlaceholder">لینک</string>
 <string name="SetUserPhotoAlertMessage">آیا می‌خواهید این عکس را برای **⁨%1$s⁩** تنظیم کنید؟ این عکس جایگزین هر عکسی که ⁨%2$s⁩ تنظیم کند خواهد شد و فقط شما آن را مشاهده خواهید کرد.</string>
 <string name="SetUserPhotoSelfAlertMessage">آیا می‌خواهید این عکس را به عنوان عکس پروفایل خود تنظیم کنید؟</string>
-<string name="SetUsernameHeader">تنظیم نام کاربری</string>
+<string name="SetUsernameHeader">تنظیم آیدی</string>
 <string name="SetVideo">تنظیم عکس</string>
 <string name="SetWallpapers">تغییر پس‌زمینه</string>
 <string name="Settings">ستینگ</string>
@@ -8589,7 +8589,7 @@
 <string name="SharingLiveLocation">در حال به اشتراک گذاری موقعیت مکانی...</string>
 <string name="SharingLiveLocationAdd">برای افزودن زمان بیشتر، بزنید</string>
 <string name="SharingLiveLocationTitle">شما در حال اشتراک موقعیت مکانی لحظه‌ای خود با ⁨%1$s⁩ هستید</string>
-<string name="SharingOfferCancelYes">بله</string>
+<string name="SharingOfferCancelYes">آرع</string>
 <string name="SharingOfferDisable1">> بدون هدایت پیام‌ها</string>
 <string name="SharingOfferDisable2">> بدون ذخیره عکس و ویدیو</string>
 <string name="SharingOfferDisable3">> بدون کپی کردن پیام‌ها</string>
@@ -8759,8 +8759,8 @@
 <string name="SortByReactions">واکنش‌ها اول</string>
 <string name="SortByReposts">بازنشرها اول</string>
 <string name="SortByTime">جدیدترین اول</string>
-<string name="SortFirstName">نام</string>
-<string name="SortLastName">نام خانوادگی</string>
+<string name="SortFirstName">اسمت</string>
+<string name="SortLastName">فامیلیت</string>
 <string name="SortedByLastSeen">مرتب شده بر اساس آخرین زمان بازدید</string>
 <string name="SortedByName">مرتب شده بر اساس نام</string>
 <string name="Sound">صدا</string>
@@ -9087,7 +9087,7 @@
 <string name="StarsTransactionsOutgoing">ارسالی</string>
 <string name="Stars_one">⁨%d⁩ ستاره</string>
 <string name="Stars_other">⁨%d⁩ ستاره</string>
-<string name="Start">شروع</string>
+<string name="Start">استارت</string>
 <string name="StartDayAt">"'شروع در تاریخ' d MMM 'در' hh:mm:ss"</string>
 <string name="StartDayYearAt">"'شروع' d MMM yyyy 'در' hh:mm:ss"</string>
 <string name="StartEncryptedChat">شروع گفتگوی محرمانه</string>
@@ -9100,7 +9100,7 @@
 <string name="StartShortDayAt">"d MMM'،' hh:mm:ss"</string>
 <string name="StartShortDayYearAt">"d MMM yyyy'،' hh:mm:ss"</string>
 <string name="StartShortTodayAt">"'امروز،' hh:mm:ss"</string>
-<string name="StartText">لطفاً کد کشور خود را تأیید نموده و شماره تلفن خود را وارد کنید.</string>
+<string name="StartText">کد کشورتو بزن و بعدش شمارتو بنویس (نه انگار که ایتا جهانیه!)</string>
 <string name="StartTextPasskey">لطفاً شماره تلفن خود را وارد کنید یا **با کلید عبور وارد شوید >**</string>
 <string name="StartTodayAt">"'شروع امروز در' hh:mm:ss"</string>
 <string name="StartVoipChannel">شروع پخش زنده</string>
@@ -9207,7 +9207,7 @@
 <string name="StoriesAlbumMenuArchive">بایگانی</string>
 <string name="StoriesAlbumMenuDeleteAlbum">حذف آلبوم</string>
 <string name="StoriesAlbumMenuDeleteAlbumAsk">آیا از حذف آلبوم **⁨%s⁩** اطمینان دارید؟</string>
-<string name="StoriesAlbumMenuEdit">ویرایش</string>
+<string name="StoriesAlbumMenuEdit">ادیت</string>
 <string name="StoriesAlbumMenuEditName">ویرایش نام</string>
 <string name="StoriesAlbumMenuPin">سنجاق کردن</string>
 <string name="StoriesAlbumMenuRemoveFromAlbum">حذف از آلبوم</string>
@@ -9654,7 +9654,7 @@
 <string name="SwitchAccountHint">برای جابجایی بین حساب‌های کاربری، نگه دارید</string>
 <string name="SwitchThemeToDay">حالت روز</string>
 <string name="SwitchThemeToNight">حالت شب</string>
-<string name="SyncContacts">همگام‌سازی مخاطبین</string>
+<string name="SyncContacts">مخاطبین ایتا بیان تو گوشیت</string>
 <string name="SyncContactsAdded">مخاطبین این دستگاه به حساب کاربری شما اضافه شدند.</string>
 <string name="SyncContactsDelete">حذف مخاطبین همگام‌سازی شده</string>
 <string name="SyncContactsDeleteText">با این کار، مخاطبین شما از سرورهای ایتا حذف خواهند شد. در صورتی که «**همگام‌سازی مخاطبین**» فعال باشد، دفترچه تلفن فعلی شما مجدداً همگام‌سازی خواهد شد.</string>
@@ -9693,8 +9693,8 @@
 <string name="TapToAddPhoto">برای افزودن عکس، بزنید</string>
 <string name="TapToAddPhotoOrBio">برای افزودن عکس یا بیوگرافی، بزنید</string>
 <string name="TapToAddPhotoOrDescription">برای افزودن عکس یا بیوگرافی، بزنید</string>
-<string name="TapToChange">برای تغییر، بزنید</string>
-<string name="TapToChangePhone">برای تغییر شماره تلفن، بزنید</string>
+<string name="TapToChange">برای تغییر بزن</string>
+<string name="TapToChangePhone">این دکمه رو بزن شماره تلفنتو عوض کن</string>
 <string name="TapToCreateTopicHint">برای ایجاد یک موضوع، بزنید</string>
 <string name="TapToDownload">برای دانلود، بزنید</string>
 <string name="TapToEditWidget">برای ویرایش ویجت، بزنید</string>
@@ -9986,7 +9986,7 @@
 <string name="Unavailable">غیر قابل دسترس</string>
 <string name="UnbanUserMonoforum">رفع محرومیت کاربر از کانال</string>
 <string name="Unblock">رفع مسدودیت کاربر</string>
-<string name="UnconfirmedAuthConfirm">بله، خودم بودم</string>
+<string name="UnconfirmedAuthConfirm">آرع، خودم بودم</string>
 <string name="UnconfirmedAuthConfirmed">ورود جدید به حساب کاربری مجاز است</string>
 <string name="UnconfirmedAuthConfirmedMessage">شما می‌توانید لیست ورودهای فعال به حساب کاربری خود را در قسمت **تنظیمات > دستگاه‌ها** بررسی کنید.</string>
 <string name="UnconfirmedAuthDeniedMessageMultiple">ما تلاش‌های ورود به حساب کاربری از ⁨%s⁩ را متوقف کردیم</string>
@@ -10208,7 +10208,7 @@
 <string name="UserSuggestBirthdayButton">پیشنهاد تاریخ تولد</string>
 <string name="UserSuggestBirthdayTitle">تولد ⁨%s⁩</string>
 <string name="UserUnblocked">مسدودیت کاربر رفع شد.</string>
-<string name="Username">نام کاربری</string>
+<string name="Username">آیدی</string>
 <string name="UsernameActivateErrorMessage">متأسفانه شما لینک‌های عمومی فعال بسیار زیادی دارید. لطفاً ابتدا یکی از لینک‌های عمومی فعال خود را پنهان کنید.</string>
 <string name="UsernameActivateErrorTitle">لینک‌های فعال بسیار زیاد</string>
 <string name="UsernameActivateLink">فعال کردن لینک</string>
@@ -10222,8 +10222,8 @@
 <string name="UsernameDeactivateLinkChannelMessage">آیا می‌خواهید این لینک را در صفحه اطلاعات کانال پنهان کنید؟</string>
 <string name="UsernameDeactivateLinkProfileMessage">آیا می‌خواهید این لینک را در صفحه اطلاعات خود پنهان کنید؟</string>
 <string name="UsernameEmpty">خالی</string>
-<string name="UsernameHelp">شما می‌توانید در**ایتا** برای خود یک نام کاربری انتخاب کنید. با این کار، افراد می‌توانند بدون نیاز به شماره تلفن شما، با استفاده از این نام کاربری شما را پیدا کرده و با شما ارتباط برقرار کنند. شما می‌توانید از کاراکترهای **9–0**، **a–z** و زیرخط استفاده کنید. حداقل طول مجاز **۶** کاراکتر است.</string>
-<string name="UsernameHelpLink">"این لینک گفتگویی را با خودتان باز می‌کند:
+<string name="UsernameHelp">ببین پسر جون این پرت و پرتی که این بالا وارد میکنی که اصلا برام مهم نیست چیه آیدیته یعنی چی ؟ یعنی هر کی یه eitaa.com/ و آیدیتو این جلو بزاره مستقیم میره تو پیویت و میرید با هم صحبت میکنید فقط حواست باشه باید فقط a-z استفاده کنی و از اعداد 0 تا 9 هم میتونی استفاده کنی خط زیرین هم مجازه یادت باشه آیدی برای اینه که کسی بدون داشتن شمارت باهات ارتباط برقرار کنه به کسی که شمارتو داره نمیخواد آیدیتو بدی</string>
+<string name="UsernameHelpLink">"این لینک زیر هم بدی به شخصی که شمارتو نداره صاف میاد تو پیویت :
  ⁨%1$s⁩"</string>
 <string name="UsernameInUse">این نام کاربری قبلاً انتخاب شده است.</string>
 <string name="UsernameInUsePurchase">این لینک در حال حاضر انتخاب شده است. با این حال، هم اکنون برای خرید در دسترس است. **بیشتر بدانید…**</string>
@@ -10776,7 +10776,7 @@
 <string name="YourEmailSuccessText">ایمیل بازیابی شما برای تأیید دو مرحله‌ای هم اکنون فعال است.</string>
 <string name="YourLocatedChannelsTooMuch">متأسفانه در حال حاضر شما گروه‌های زیادی بر اساس موقعیت مکانی دارید. لطفاً ابتدا یکی از گروه‌های فعلی خود را حذف کنید.</string>
 <string name="YourLoginEmailChangedSuccess">ایمیل شما تغییر یافت.</string>
-<string name="YourName">نام شما</string>
+<string name="YourName">اسمت</string>
 <string name="YourNameChanged">نام به‌روزرسانی شد.</string>
 <string name="YourNetworkUsageSince">میزان استفاده از شبکه شما از تاریخ ⁨%1$s⁩</string>
 <string name="YourNewEmail">ایمیل جدید شما</string>
@@ -10786,7 +10786,7 @@
 <string name="YourPasswordHeader">گذرواژه شما</string>
 <string name="YourPasswordRemember">حساب کاربری شما با تأیید دو مرحله‌ای محافظت می‌شود. آیا همچنان گذرواژه خود را به خاطر دارید؟</string>
 <string name="YourPasswordRememberNo">مطمئن نیستم</string>
-<string name="YourPasswordRememberYes">بله، قطعاً</string>
+<string name="YourPasswordRememberYes">آرع، قطعاً</string>
 <string name="YourPasswordReset">گذرواژه شما با موفقیت غیرفعال شد</string>
 <string name="YourPasswordSuccess">عملیات با موفقیت انجام شد!</string>
 <string name="YourPasswordSuccessText">گذرواژه تأیید دو مرحله‌ای شما اکنون فعال است.</string>
