@@ -2046,7 +2046,7 @@
 <string name="CallReportSent">از این که به ما در بهبود تماس‌های ایتای کمک می‌کنید متشکریم.</string>
 <string name="CallText">ایتا ظرف ⁨%1$d⁩:⁨%2$02d⁩ با شما تماس خواهد گرفت</string>
 <string name="CallViaEitaa">تماس ایتا</string>
-<string name="CallVideoPin">سنجاق کردن</string>
+<string name="CallVideoPin">بکوبونش اون بالا</string>
 <string name="CallVideoUnpin">برداشتن سنجاق</string>
 <string name="Calling">در حال تماس با شما...</string>
 <string name="Calls">تماس‌ها</string>
@@ -2423,7 +2423,8 @@
 <string name="ChatListDefault">دو خط</string>
 <string name="ChatListExpanded">سه خط</string>
 <string name="ChatListSwipeGesture">وقتی میکشی چی بشه ؟</string>
-<string name="ChatListSwipeGestureInfo">وقتی یه چتو به سمت چپ میکشی یه اتفاقی براش میفته میتونی اوون اتفاقی این بالا تنظیم کنی</string>
+<string name="ChatListSwipeGestureInfo">وقتی یه چتو به سمت چپ میکشی یه اتفاقی براش میفته
+میتونی اون اتفاق رو این بالا تنظیم کنی</string>
 <string name="ChatLiveStream">پخش زنده</string>
 <string name="ChatLocation">موقعیت مکانی</string>
 <string name="ChatLock">قفل‌کردن گفتگوها</string>
@@ -2995,7 +2996,7 @@
 <string name="Devices">دستگاه‌ها</string>
 <string name="Dey">دی</string>
 <string name="DialogNotAvailable">امکان‌پذیر نیست</string>
-<string name="DialogPin">سنجاق کردن</string>
+<string name="DialogPin">بکوبونش اون بالا</string>
 <string name="DialogUnpin">برداشتن سنجاق</string>
 <string name="DiceEmojiInfo">برای امتحان کردن شانستان، یک ایموجی ⁨%1$s⁩ ارسال کنید.</string>
 <string name="DiceInfo2">ایموجی **تاس** را در گفتگوها بفرستید و تاس بریزید.</string>
@@ -3855,10 +3856,10 @@
 <string name="FollowersChartTitle">دنبال‌کنندگان</string>
 <string name="Font">فونت</string>
 <string name="FontSize">اندازه فونت</string>
-<string name="FontSizePreviewLine1">می‌دونی ساعت چنده؟</string>
-<string name="FontSizePreviewLine2">تو تهران صبحه 😎</string>
+<string name="FontSizePreviewLine1">آره والا!</string>
+<string name="FontSizePreviewLine2">اینقدر پاچه خورده دیگه پاچه نیست</string>
 <string name="FontSizePreviewName">باب هریس</string>
-<string name="FontSizePreviewReply">صبح بخیر! 👋</string>
+<string name="FontSizePreviewReply">چقدر این اصغر پاچه‌خواره</string>
 <string name="FontType">نوع فونت</string>
 <string name="FootsAway">⁨%1$s⁩ فوت دورتر</string>
 <string name="FootsFromYou">⁨%1$s⁩ فوت دورتر از شما</string>
@@ -4303,7 +4304,7 @@
 <string name="Gift2PeerColorReplyEmptyTitle">شما هیچ هدیه‌ای ندارید که بتوانید از آن به عنوان رنگ پاسخ استفاده کنید.</string>
 <string name="Gift2PerUserLimit_one">شما در حال حاضر، **⁨%d⁩** عدد از این هدیه‌ها را ارسال کرده‌اید که سقف مجاز است.</string>
 <string name="Gift2PerUserLimit_other">شما در حال حاضر، **⁨%d⁩** عدد از این هدیه‌ها را ارسال کرده‌اید که سقف مجاز است.</string>
-<string name="Gift2Pin">سنجاق کردن</string>
+<string name="Gift2Pin">بکوبونش اون بالا</string>
 <string name="Gift2PinnedSubtitle">از این پس همیشه در قسمت بالا نمایش داده خواهد شد.</string>
 <string name="Gift2PinnedTitle">هدیه سنجاق شد</string>
 <string name="Gift2Premium">اهدای پرمیوم</string>
@@ -5057,7 +5058,7 @@
 <string name="InactiveChatSignature">⁨%1$s⁩، غیرفعال به مدت ⁨%2$s⁩</string>
 <string name="InactiveChats">گفتگوهای غیرفعال</string>
 <string name="InappBrowser">مرورگر ایتا</string>
-<string name="InappBrowserInfo">اگه یه لینکی مثلا برا آپارات باشه تو خود ایتا باز شه ؟</string>
+<string name="InappBrowserInfo">اگه‌یه‌لینکی‌مثلابراآپارات‌باشه‌توخودایتاباز‌شه‌؟</string>
 <string name="IncomingCalls">تماس‌های دریافتی</string>
 <string name="IncomingCallsSystemSetting">اعلان‌های تماس داخلی</string>
 <string name="IncomingCallsSystemSettingDescription">می‌توانید صدای زنگ را در قسمت ایتا > تنظیمات > اعلان‌ها و صداها تغییر دهید.</string>
@@ -6952,7 +6953,7 @@
 <string name="PinChatsLimitTitle">گفتگوهای سنجاق شده</string>
 <string name="PinFolderLimitReached">متأسفانه نمی‌توانید گفتگوی دیگری را به بالای صفحه سنجاق کنید.</string>
 <string name="PinInTheList">سنجاق کردن در لیست گفتگوها</string>
-<string name="PinMessage">سنجاق کردن</string>
+<string name="PinMessage">بکوبونش اون بالا</string>
 <string name="PinMessageAlert">این پیام در گروه سنجاق شود؟</string>
 <string name="PinMessageAlertChannel">آیا می‌خواهید این پیام را در این کانال سنجاق کنید؟</string>
 <string name="PinMessageAlertChat">آیا می‌خواهید این پیام را به بالای گفتگو سنجاق کنید؟</string>
@@ -9209,7 +9210,7 @@
 <string name="StoriesAlbumMenuDeleteAlbumAsk">آیا از حذف آلبوم **⁨%s⁩** اطمینان دارید؟</string>
 <string name="StoriesAlbumMenuEdit">ادیت</string>
 <string name="StoriesAlbumMenuEditName">ویرایش نام</string>
-<string name="StoriesAlbumMenuPin">سنجاق کردن</string>
+<string name="StoriesAlbumMenuPin">بکوبونش اون بالا</string>
 <string name="StoriesAlbumMenuRemoveFromAlbum">حذف از آلبوم</string>
 <string name="StoriesAlbumMenuReorder">تغییر ترتیب</string>
 <string name="StoriesAlbumMenuSelect">انتخاب</string>
@@ -9638,7 +9639,7 @@
 <string name="SwipeSettingsDelete">حذف شه</string>
 <string name="SwipeSettingsFolders">هیچی نشه</string>
 <string name="SwipeSettingsMute">سایلنت شه</string>
-<string name="SwipeSettingsPin">سنجاق کردن</string>
+<string name="SwipeSettingsPin">بکوبونش اون بالا</string>
 <string name="SwipeSettingsRead">سین شه</string>
 <string name="SwipeToGoNextArchive">برای رفتن به کانال‌های بایگانی شده، به سمت بالا بکشید</string>
 <string name="SwipeToGoNextChannel">برای رفتن به کانال خوانده نشده بعدی، به سمت بالا بکشید</string>
@@ -10007,7 +10008,7 @@
 <string name="UndoAllCustom">تمامی تنظیمات اعلان‌‌های سفارشی برای مخاطبین، گروه‌ها و کانال‌های خود را به حالت قبلی بازگردانید.</string>
 <string name="UndoNoCaps">بازگردانی</string>
 <string name="Unhide">خروج از حالت پنهان</string>
-<string name="UnhideFromTop">سنجاق کردن</string>
+<string name="UnhideFromTop">بکوبونش اون بالا</string>
 <string name="UniqueGiftNotFound">هدیه پیدا نشد.</string>
 <string name="UniqueGiftNotFoundBurned">این هدیه قبلاً سوزانده شده است.</string>
 <string name="UnknownError">خطای ناشناخته</string>
